@@ -1,0 +1,15 @@
+dist/
+build/
+__pycache__/
+*.spec
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+env/
+venv/
+.venv/
+*.log
+
+
